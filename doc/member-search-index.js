@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"week1","c":"MathOperations","l":"add(int, int)","u":"add(int,int)"},{"p":"week1","c":"MathOperations","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"week1","c":"MathOperations","l":"MathOperations()","u":"%3Cinit%3E()"}];updateSearchResults();

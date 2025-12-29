@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"tutorial_g7","l":"week1"}];updateSearchResults();
